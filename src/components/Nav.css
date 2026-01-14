@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navBox {
+  position: fixed;
+  bottom: 10px;
+  width: 80%;
+  height: 30px;
+  display: flex;
+  background: #2F2D63;
+  justify-self: center;
+  border-radius: 30px;
+  padding: 10px 0;
+}
+
+.navList {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  flex-direction: row;
+  align-items: center;
+  list-style: none;
+}
+.navList li {
+  text-decoration: none;
+  color: white;
+  font-size: 30px;
+}
+.navList li a {
+  text-decoration: none;
+  color: white;
+  font-size: 25px;
+}

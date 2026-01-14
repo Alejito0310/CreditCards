@@ -1,0 +1,24 @@
+.cardContainer .card1{
+    min-width: 85%;
+    margin-right: 5px;
+    margin-left: 7px;
+    rotate: 270deg;
+    border-radius: 45px;
+}
+.carrusel{
+    width: 100%;
+    padding: 60px 0px;
+    flex-direction: row;
+    overflow: hidden;
+}
+.cardContainer {
+  display: flex;
+  height: 350px;
+  width: 100%;
+  transition: transform 0.4s ease;
+}
+.Controls{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}

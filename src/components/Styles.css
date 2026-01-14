@@ -1,0 +1,46 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+.card1{
+  background: #191943;
+  background: linear-gradient(130deg, rgba(25, 25, 67, 1) 0%, rgba(161, 41, 137, 1) 100%);
+  width: 80%;
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  border-radius: 25px;
+  padding: 25px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin: auto;
+}
+.t1{
+  font-size: 38px;
+  margin-top: 20px;
+  margin-left: 25px;
+}
+.img{
+  width: 85%;
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  height: auto;
+  margin-left: auto;
+  margin-right: 20px;
+}
+.n{
+    display: flex;
+    flex-direction: row;
+}
+.n2{
+  margin-top: 25px;
+  margin-left: 25px;
+}
+.img2{
+  width: 40px;
+  height: 30px;
+  margin-left: auto;
+  margin-right: 20px;
+  align-self: flex-end;
+}
